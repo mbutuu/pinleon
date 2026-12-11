@@ -1,0 +1,13 @@
+{
+  "name": "pinleon",
+  "description": "pinleon: visual notes on your running web app, fixed by Claude Code.",
+  "owner": { "name": "pinleon contributors" },
+  "plugins": [
+    {
+      "name": "pinleon",
+      "source": "./plugin",
+      "description": "Draw a box on your running web app, write a comment, and run /pinleon:fix.",
+      "category": "development"
+    }
+  ]
+}

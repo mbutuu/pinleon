@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f6f5f1; color: #222; }
+.top { display: flex; align-items: center; gap: 24px; padding: 12px 24px; background: #fff; border-bottom: 1px solid #e5e2da; }
+.brand { font-weight: 800; font-size: 20px; color: #2f6f4f; }
+nav a { margin-right: 16px; color: #333; text-decoration: none; }
+nav a[aria-current='page'] { font-weight: 700; text-decoration: underline; }
+.cart { margin-left: auto; }
+main { max-width: 960px; margin: 0 auto; padding: 24px; }
+.intro h1 { margin: 0; }
+.clock { color: #888; font-size: 13px; }
+.products { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+.account form { display: grid; gap: 12px; max-width: 420px; }
+.account label { display: grid; gap: 4px; }
+.account input { padding: 8px; border: 1px solid #ccc; border-radius: 6px; font: inherit; }
+.save { justify-self: start; padding: 8px 16px; }

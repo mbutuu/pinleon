@@ -1,0 +1,24 @@
+{
+  "name": "pinleon",
+  "displayName": "pinleon",
+  "version": "0.1.0",
+  "description": "Point at a UI problem in your running web app, leave a note, and let Claude Code fix it. A chameleon pin marks each note and changes colour as Claude works on it. Local only: no accounts, no cloud, no telemetry.",
+  "author": {
+    "name": "pinleon contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "visual-feedback",
+    "ui",
+    "frontend",
+    "annotations",
+    "mcp"
+  ],
+  "network": {
+    "hosts": [
+      "127.0.0.1"
+    ]
+  },
+  "homepage": "https://github.com/mbutuu/pinleon",
+  "repository": "https://github.com/mbutuu/pinleon"
+}

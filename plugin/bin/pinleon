@@ -1,0 +1,6 @@
+#!/bin/sh
+# pinleon CLI, on the Bash tool's PATH while the plugin is enabled.
+#   pinleon init [--port N] [--origin URL]   set up .pinleon/config.json, print the script tag
+#   pinleon --http-only                      serve the widget without a Claude session
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec node "$here/../server/index.js" "$@"

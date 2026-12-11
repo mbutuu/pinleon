@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trailhead (pinleon demo)</title>
+  <link rel="stylesheet" href="/style.css">
+  <!-- pinleon: development only. This page has no build step, so the tag cannot be stripped;
+       it loads the widget only when the page is served from this machine. -->
+  <script>
+    (function () {
+      var h = location.hostname;
+      if (h === 'localhost' || h === '127.0.0.1' || h === '[::1]' || /\.localhost$/.test(h)) {
+        var s = document.createElement('script');
+        s.src = 'http://127.0.0.1:4747/widget.js';
+        s.setAttribute('data-pinleon-project', 'p_demo_plain_01');
+        document.head.appendChild(s);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/" data-link>Trailhead</a>
+    <nav>
+      <a href="/" data-link>Trails</a>
+      <a href="/settings" data-link>Settings</a>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+
+  <template id="page-home">
+    <section class="hero">
+      <h1>Find your next trail</h1>
+      <p class="lede">Hand-picked routes within two hours of the city, rated by people who walked them last weekend.</p>
+      <button class="btn btn-primary cta" type="button">Start exploring nearby trails today</button>
+    </section>
+    <section class="grid" aria-label="Trails">
+      <article class="card" data-testid="trail-ridge">
+        <h2>Ridge Loop</h2>
+        <p class="meta">8.4 km · 420 m climb</p>
+        <p>Open ridgeline with views over both valleys. Windy after noon.</p>
+        <a class="more" href="/trail/ridge" data-link>Details</a>
+      </article>
+      <article class="card" data-testid="trail-falls">
+        <h2>Cedar Falls</h2>
+        <p class="meta">5.1 km · 180 m climb</p>
+        <p>Shaded forest path to a 20 m waterfall. Good for kids.</p>
+        <a class="more" href="/trail/falls" data-link>Details</a>
+      </article>
+      <article class="card" data-testid="trail-lake">
+        <h2>Mirror Lake</h2>
+        <p class="meta">12 km · 610 m climb</p>
+        <p>Long climb, quiet alpine lake at the top. Bring layers.</p>
+        <a class="more" href="/trail/lake" data-link>Details</a>
+      </article>
+    </section>
+  </template>
+
+  <template id="page-settings">
+    <section class="panel">
+      <h1>Settings</h1>
+      <form class="settings" onsubmit="event.preventDefault()">
+        <label>Email <input name="email" type="email" autocomplete="off"></label>
+        <label>Password <input name="password" type="password" autocomplete="new-password"></label>
+        <label>Bio <textarea name="bio" rows="3"></textarea></label>
+        <input type="hidden" name="csrf_token" value="eyJhbGciOiJIUzI1NiJ9.ZGVtb19zZWNyZXRfcGF5bG9hZA.c2lnbmF0dXJlX2RlbW8xMjM">
+        <div class="actions">
+          <button class="btn" type="reset">Cancel</button>
+          <button class="btn btn-primary save" type="submit">Save changes</button>
+        </div>
+      </form>
+    </section>
+  </template>
+
+  <script src="/app.js"></script>
+</body>
+</html>

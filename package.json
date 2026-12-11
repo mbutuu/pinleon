@@ -1,0 +1,16 @@
+{
+  "name": "pinleon-dev",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Development tooling for the pinleon Claude Code plugin. The plugin itself (plugin/) has no dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "demo": "node demo/serve.js plain",
+    "test": "node --test test/unit/*.test.js",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}

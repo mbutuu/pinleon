@@ -1,0 +1,14 @@
+diff --git a/style.css b/style.css
+index 1f704cb..3065e51 100644
+--- a/style.css
++++ b/style.css
+@@ -13,8 +13,7 @@ svg { width: 100px !important; }
+ .lede { color: #555; max-width: 560px; }
+ .btn { display: inline-block; padding: 10px 18px; border-radius: 6px; background: #e7e1d3; cursor: pointer; }
+ .btn-primary { background: #c4572d; color: #fff; }
+-/* demo bug: the call to action is too narrow and cuts its label off */
+-.cta { width: 160px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
++.cta { white-space: nowrap; }
+ .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; padding: 0 24px 48px; max-width: 860px; margin: 0 auto; }
+ .card { background: #fff; border: 1px solid #e4dccb; border-radius: 10px; padding: 16px 18px; }
+ .card h2 { margin: 0; font-size: 22px; }

@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 Georgia, "Times New Roman", serif; color: #222; background: #faf7f0; }
+/* deliberately aggressive site CSS: the widget must not be affected */
+button { all: unset; }
+div { font-size: 15px; }
+svg { width: 100px !important; }
+
+.top { display: flex; align-items: center; justify-content: space-between; padding: 14px 24px; background: #23422f; }
+.top a { color: #f2ead8; text-decoration: none; margin-left: 18px; }
+.brand { font-weight: bold; font-size: 20px; margin-left: 0 !important; }
+.hero { padding: 48px 24px 32px; max-width: 860px; margin: 0 auto; }
+.hero h1 { font-size: 40px; margin: 0 0 8px; }
+.lede { color: #555; max-width: 560px; }
+.btn { display: inline-block; padding: 10px 18px; border-radius: 6px; background: #e7e1d3; cursor: pointer; }
+.btn-primary { background: #c4572d; color: #fff; }
+/* demo bug: the call to action is too narrow and cuts its label off */
+.cta { width: 160px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; padding: 0 24px 48px; max-width: 860px; margin: 0 auto; }
+.card { background: #fff; border: 1px solid #e4dccb; border-radius: 10px; padding: 16px 18px; }
+.card h2 { margin: 0; font-size: 22px; }
+.meta { color: #888; margin: 2px 0 8px; font-size: 14px; }
+.more { color: #c4572d; }
+.panel { max-width: 520px; margin: 32px auto; padding: 0 24px; }
+.settings label { display: block; margin-bottom: 14px; }
+.settings input, .settings textarea { display: block; width: 100%; padding: 8px; margin-top: 4px; font: inherit; border: 1px solid #ccc; border-radius: 6px; }
+.actions { display: flex; gap: 10px; justify-content: flex-end; }
+@media (max-width: 600px) { .hero h1 { font-size: 30px; } .top nav a { margin-left: 10px; } }
